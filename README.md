@@ -8,13 +8,13 @@ Control a full set of drawing tools — lines, rectangles, circles, freehand dra
 
 ## Features
 
-- ✋ **Real-time Hand Tracking** — Uses MediaPipe to detect and track hand landmarks at 60fps
-- ✏️ **Freehand Draw** — Draw freely by raising your index finger
-- 📏 **Line Tool** — Draw straight lines between two points
-- ⬜ **Rectangle Tool** — Drag to create rectangles
-- ⭕ **Circle Tool** — Drag to draw circles of any size
-- 🧹 **Eraser Tool** — Erase parts of your drawing with a circular eraser
-- 🎨 **Tool Selector** — Hover your finger over the toolbar for 0.8s to switch tools
+-  **Real-time Hand Tracking** — Uses MediaPipe to detect and track hand landmarks at 60fps
+-  **Freehand Draw** — Draw freely by raising your index finger
+-  **Line Tool** — Draw straight lines between two points
+-  **Rectangle Tool** — Drag to create rectangles
+-  **Circle Tool** — Drag to draw circles of any size
+-  **Eraser Tool** — Erase parts of your drawing with a circular eraser
+-  **Tool Selector** — Hover your finger over the toolbar for 0.8s to switch tools
 
 ## How It Works
 
